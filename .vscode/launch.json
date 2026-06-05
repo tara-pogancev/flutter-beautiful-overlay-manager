@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Example",
+      "type": "dart",
+      "request": "launch",
+      "program": "beautiful_overlay_manager/example/lib/main.dart",
+      "cwd": "${workspaceFolder}/beautiful_overlay_manager/example"
+    }
+  ],
+  "compounds": []
+}
